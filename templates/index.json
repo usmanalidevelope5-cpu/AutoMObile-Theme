@@ -6,26 +6,26 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Image banner",
+            "heading": "Professional Auto Repair Services",
             "heading_size": "h0"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text": "Expert mechanics providing quality automotive services for all makes and models. From routine maintenance to complex repairs.",
             "text_style": "body"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop all",
-            "button_link_1": "shopify://collections/all",
-            "button_style_secondary_1": true,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
+            "button_label_1": "Book Service",
+            "button_link_1": "shopify://pages/contact",
+            "button_style_secondary_1": false,
+            "button_label_2": "View Services",
+            "button_link_2": "#services",
+            "button_style_secondary_2": true
           }
         }
       },
@@ -197,12 +197,63 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "automotive_services": {
+      "type": "automotive-services",
+      "blocks": {
+        "service_1": {
+          "type": "service",
+          "settings": {
+            "title": "Oil Change & Maintenance",
+            "description": "<p>Regular oil changes are essential for engine longevity. Our certified technicians use high-quality oils and filters.<\/p>",
+            "price": "$49.99+",
+            "button_label": "Book Now",
+            "button_link": "shopify://pages/contact"
+          }
+        },
+        "service_2": {
+          "type": "service",
+          "settings": {
+            "title": "Brake Services",
+            "description": "<p>Ensure your safety with our comprehensive brake inspection, repair, and replacement services.<\/p>",
+            "price": "$89.99+",
+            "button_label": "Book Now",
+            "button_link": "shopify://pages/contact"
+          }
+        },
+        "service_3": {
+          "type": "service",
+          "settings": {
+            "title": "Engine Diagnostics",
+            "description": "<p>Advanced diagnostic equipment to identify and resolve engine performance issues quickly.<\/p>",
+            "price": "$99.99+",
+            "button_label": "Book Now",
+            "button_link": "shopify://pages/contact"
+          }
+        }
+      },
+      "block_order": [
+        "service_1",
+        "service_2",
+        "service_3"
+      ],
+      "settings": {
+        "title": "Our Automotive Services",
+        "subtitle": "Professional service for all your vehicle needs",
+        "columns_desktop": 3,
+        "columns_mobile": 1,
+        "heading_size": "h1",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "image_banner",
     "rich_text",
     "featured_collection",
+    "automotive_services",
     "collage",
     "video",
     "multicolumn"

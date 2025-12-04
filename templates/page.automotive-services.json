@@ -1,0 +1,137 @@
+{
+  "sections": {
+    "automotive_services": {
+      "type": "automotive-services",
+      "blocks": {
+        "service_1": {
+          "type": "service",
+          "settings": {
+            "title": "Oil Change & Maintenance",
+            "description": "<p>Regular oil changes are essential for engine longevity. Our certified technicians use high-quality oils and filters.</p>",
+            "price": "$49.99+",
+            "button_label": "Book Now",
+            "button_link": "shopify://pages/contact"
+          }
+        },
+        "service_2": {
+          "type": "service",
+          "settings": {
+            "title": "Brake Services",
+            "description": "<p>Ensure your safety with our comprehensive brake inspection, repair, and replacement services.</p>",
+            "price": "$89.99+",
+            "button_label": "Book Now",
+            "button_link": "shopify://pages/contact"
+          }
+        },
+        "service_3": {
+          "type": "service",
+          "settings": {
+            "title": "Engine Diagnostics",
+            "description": "<p>Advanced diagnostic equipment to identify and resolve engine performance issues quickly.</p>",
+            "price": "$99.99+",
+            "button_label": "Book Now",
+            "button_link": "shopify://pages/contact"
+          }
+        },
+        "service_4": {
+          "type": "service",
+          "settings": {
+            "title": "Tire Services",
+            "description": "<p>Professional tire installation, balancing, rotation, and replacement services.</p>",
+            "price": "$19.99+",
+            "button_label": "Book Now",
+            "button_link": "shopify://pages/contact"
+          }
+        },
+        "service_5": {
+          "type": "service",
+          "settings": {
+            "title": "Battery Replacement",
+            "description": "<p>Reliable battery testing and replacement services to keep you on the road.</p>",
+            "price": "$89.99+",
+            "button_label": "Book Now",
+            "button_link": "shopify://pages/contact"
+          }
+        },
+        "service_6": {
+          "type": "service",
+          "settings": {
+            "title": "AC Service & Repair",
+            "description": "<p>Complete air conditioning system service and repair to keep you cool.</p>",
+            "price": "$129.99+",
+            "button_label": "Book Now",
+            "button_link": "shopify://pages/contact"
+          }
+        }
+      },
+      "block_order": [
+        "service_1",
+        "service_2",
+        "service_3",
+        "service_4",
+        "service_5",
+        "service_6"
+      ],
+      "settings": {
+        "title": "Our Comprehensive Automotive Services",
+        "subtitle": "Professional service for all your vehicle needs",
+        "columns_desktop": 3,
+        "columns_mobile": 1,
+        "heading_size": "h1",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "faq_1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How often should I get an oil change?",
+            "icon": "check_mark",
+            "row_content": "<p>We recommend changing your oil every 3,000 to 5,000 miles or every 3 to 6 months, whichever comes first. However, newer vehicles with synthetic oil may go longer between changes. Consult your owner's manual for manufacturer recommendations.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What should I do if my check engine light comes on?",
+            "icon": "check_mark",
+            "row_content": "<p>Don't panic! While it's important to have it checked, it doesn't always mean a major repair. Schedule an appointment with us as soon as possible to diagnose the issue and prevent further damage.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How can I tell if my brakes need servicing?",
+            "icon": "check_mark",
+            "row_content": "<p>Signs that your brakes need attention include squealing or grinding noises, vibration when braking, pulling to one side, or a soft brake pedal. Have your brakes inspected annually or immediately if you notice any of these symptoms.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3"
+      ],
+      "settings": {
+        "caption": "FAQ",
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "section",
+        "container_color_scheme": "scheme-2",
+        "color_scheme": "scheme-1",
+        "open_first_collapsible_row": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "automotive_services",
+    "collapsible_content"
+  ]
+}
